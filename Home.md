@@ -14,6 +14,6 @@ LCD1602 notar 16x2 af gridum sem hafa nokkra pixela sem hægt er að skrifa staf
 * Ahverju þarf að stýra LCD1602 með nokkrum pinnum (4 eða 8) á sama tíma? útskýrðu!
 Til að senda upplýsingar á skjáinn þarf allavega að nota 4 pinna því þá ertu að nota 4-bit upplýsingar og þú getur bara ekki notað hægari upplýsingar en það. Ef þú notar ekki 8 pinna eða 8-bit upplýsingar þá þurfa fleiri upplýsingar að koma í gegnum þessa fjóra pinna heldur en að myndu koma í gegnum 8 pinna svo að ef þú tengir 4 pinna þá verður það hægvirkara en mun alveg virka. Skjárinn notar 8-bit en 4-bit virker líka því að upplýsingar sem við sendum á skjáinn eins og eitthvað ASCII value sem eru 8 binary tölur svo ef þú notar alla 8 pinnana þá fara upplýsingarnar bara mjög fljótlega því þú sendir allar 8 binary tölurnar í einu en ef þú notar bara 4-bit þá þarf að skipta ASCII value-inu í tvennt og senda upplýsingarnar fjórar í einu sem að gerir það hægvirkara.
 * [Tinkercad hönnun](https://www.tinkercad.com/things/5ctg9kI1CYu-verkefni-31)
-* [Verkleg hönnun]()
+* [Verkleg hönnun](https://github.com/SiggiMatti/Verkefni3-VESM2/blob/master/IMG_3980385.MOV)
 * [Kóðaskrá](https://github.com/SiggiMatti/Verkefni3-VESM2/blob/master/lcd-verkefni-3.1/led-verkefni-3.1.ino)
 
