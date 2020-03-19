@@ -17,4 +17,5 @@ Til að senda upplýsingar á skjáinn þarf allavega að nota 4 pinna því þ�
 * [Verkleg hönnun](https://github.com/SiggiMatti/Verkefni3-VESM2/blob/master/IMG_3980385.MOV)
 * [Kóðaskrá](https://github.com/SiggiMatti/Verkefni3-VESM2/blob/master/lcd-verkefni-3.1/led-verkefni-3.1.ino)
 
-## Verkefni 2
+
+## Verkefni 3.2
