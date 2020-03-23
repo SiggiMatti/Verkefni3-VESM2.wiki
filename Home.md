@@ -31,4 +31,4 @@ NPN er kveiktur þegar að það er gefið straum til hans en PNP gerir akkúrat
 
 * [Tinkercad hönnun](https://www.tinkercad.com/things/8Xxbbnfpuzj-glorious-hango-inari)
 * [Verkleg hönnun]()
-* [Kóðaskrá]()
+* [Kóðaskrá](https://github.com/SiggiMatti/Verkefni3-VESM2/blob/master/dcmotor_mar23a/dcmotor_mar23a.ino)
