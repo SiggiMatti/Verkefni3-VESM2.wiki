@@ -27,8 +27,14 @@ Servo motors þurfa merki frá microcontroller eins og Arduino og geta bara snú
 * Hvað gerir transistor?  
 Transistor tekur inn straum og gerir hann sterkari. Transistorar leyfa rafmagni líka bara að fara í gegnum eina hlið og koma úr hinni svo straumurinn kemst ekki fram og til baka.  
 * Hver er munurinn á NPN og PNP transistorum?  
-NPN er kveiktur þegar að það er gefið straum til hans en PNP gerir akkúrat öfugt við þetta og er kveiktur þegar það er enignn straumur hjá honum.
+NPN er kveiktur þegar að það er gefið straum til hans en PNP gerir akkúrat öfugt við þetta og er kveiktur þegar það er enignn straumur hjá honum.  
+* Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?  
+Því þá getum við valið hversu sterkan straum við viljum gefa út frá PWM pinnanum og þá getum við stjórnað hverus hratt mótorinn fer.  
+* Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors?  
+Transistorinn stjórnar kraftinum til mótorsins, diode gerir kraftinn frá transistorinn sterkari til þess að geta notað DC motorinn og síðan þarf að nota viðnám á transistorinn til að minnka strauminn sem fer í gegnum hann bara eins og við gerum við venjulega LED peru.  
 
 * [Tinkercad hönnun](https://www.tinkercad.com/things/8Xxbbnfpuzj-glorious-hango-inari)
-* [Verkleg hönnun]()
-* [Kóðaskrá](https://github.com/SiggiMatti/Verkefni3-VESM2/blob/master/dcmotor_mar23a/dcmotor_mar23a.ino)
+* [Verkleg hönnun](https://github.com/SiggiMatti/Verkefni3-VESM2/blob/master/IMG_266170856.MOV)
+* [Kóðaskrá](https://github.com/SiggiMatti/Verkefni3-VESM2/blob/master/dcmotor_mar23a/dcmotor_mar23a.ino)  
+
+## Verkefni 3.3
