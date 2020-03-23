@@ -15,7 +15,20 @@ LCD1602 notar 16x2 af gridum sem hafa nokkra pixela sem hægt er að skrifa staf
 Til að senda upplýsingar á skjáinn þarf allavega að nota 4 pinna því þá ertu að nota 4-bit upplýsingar og þú getur bara ekki notað hægari upplýsingar en það. Ef þú notar ekki 8 pinna eða 8-bit upplýsingar þá þurfa fleiri upplýsingar að koma í gegnum þessa fjóra pinna heldur en að myndu koma í gegnum 8 pinna svo að ef þú tengir 4 pinna þá verður það hægvirkara en mun alveg virka. Skjárinn notar 8-bit en 4-bit virker líka því að upplýsingar sem við sendum á skjáinn eins og eitthvað ASCII value sem eru 8 binary tölur svo ef þú notar alla 8 pinnana þá fara upplýsingarnar bara mjög fljótlega því þú sendir allar 8 binary tölurnar í einu en ef þú notar bara 4-bit þá þarf að skipta ASCII value-inu í tvennt og senda upplýsingarnar fjórar í einu sem að gerir það hægvirkara.
 * [Tinkercad hönnun](https://www.tinkercad.com/things/5ctg9kI1CYu-verkefni-31)
 * [Verkleg hönnun](https://github.com/SiggiMatti/Verkefni3-VESM2/blob/master/IMG_3980385.MOV)
-* [Kóðaskrá](https://github.com/SiggiMatti/Verkefni3-VESM2/blob/master/lcd-verkefni-3.1/led-verkefni-3.1.ino)
-
+* [Kóðaskrá](https://github.com/SiggiMatti/Verkefni3-VESM2/blob/master/lcd-verkefni-3.1/led-verkefni-3.1.ino)  
 
 ## Verkefni 3.2
+* Hvernig er skrefmótor (e. stepper motor) ólíkur hefðbundnum DC mótor?  
+Þú getur ekki stillt stöðu DC motors og getur ekki hafið neinar litlar stillingar heldur snýst hann bara ef hann hefur rafmagn og stoppar þegar hann hefur það ekki. Þú hefur miklu meiri stjórn yfir stepper motor og þú getur gert litlar stillingar eins og að láta hann snúast 10 gráður til dæmis.  
+* Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor?  
+Servo motors þurfa merki frá microcontroller eins og Arduino og geta bara snúsit 180 gráður og þú getur stillt stöðu hans en hún er ekki alveg nákvæm og þú getur valið hversu hratt mótorinn snýst. DC motor er ekki svona og bara annaðhvort snýst eða ekki.  
+* Hvernig er hægt að stjórna í hvora áttina DC mótor snýst?  
+Þú einfaldlega breytir vírnum sem tengist í 5V í ground og vírnum sem tenigst í ground í 5V.  
+* Hvað gerir transistor?  
+Transistor tekur inn straum og gerir hann sterkari. Transistorar leyfa rafmagni líka bara að fara í gegnum eina hlið og koma úr hinni svo straumurinn kemst ekki fram og til baka.  
+* Hver er munurinn á NPN og PNP transistorum?  
+NPN er kveiktur þegar að það er gefið straum til hans en PNP gerir akkúrat öfugt við þetta og er kveiktur þegar það er enignn straumur hjá honum.
+
+* [Tinkercad hönnun](https://www.tinkercad.com/things/8Xxbbnfpuzj-glorious-hango-inari)
+* [Verkleg hönnun]()
+* [Kóðaskrá]()
