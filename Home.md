@@ -47,5 +47,12 @@ L293D eykur struminn sem að er gefinn til hans sem að leyfir okkur meðal anna
 * Hver er munurinn á L293 or L293D?  
 L293D hefur H-brú og það gerir því kleift að skipta um átt mótorsins með því að nota fjóra takka og það fer eftir því hverjir tveir takkar eru opnir hvor áttina straumurinn fer í.  
 * Í lesson 15 er eftirfarandi kóðabútur, útskýrðu hann útfrá H-Bridge  
-Þessi kóðabútur tekur inn hraða mótorsins og stillir hraðann og tekur líka inn hvort það er búið að ýta á takkann eða ekki og snýr honum við eða ekki út frá því. Þetta virkar með því að nota digitalWrite(in1Pin, ! reverse) og digitalWrite(in2Pin, reverse) því að með því að nota upphrópunarmerki hjá in1Pin þá þýðir það not og er öfugt við það sem reverse er svo ef reverse er HIGH þá væri in1Pin LOW, en in2Pin notar ekki upphrópunarmerki svo að þessir tveir pinnar eru aldrei það sama og það þarf líka að vera þannig því að til þess að geta notað H-Bridge mega tveir pinnar aldrei vera báðir HIGH eða lOW því þá short circuitar það því þá er rafmagnið ekki að flæða rétt.
-
+Þessi kóðabútur tekur inn hraða mótorsins og stillir hraðann og tekur líka inn hvort það er búið að ýta á takkann eða ekki og snýr honum við eða ekki út frá því. Þetta virkar með því að nota digitalWrite(in1Pin, ! reverse) og digitalWrite(in2Pin, reverse) því að með því að nota upphrópunarmerki hjá in1Pin þá þýðir það not og er öfugt við það sem reverse er svo ef reverse er HIGH þá væri in1Pin LOW, en in2Pin notar ekki upphrópunarmerki svo að þessir tveir pinnar eru aldrei það sama og það þarf líka að vera þannig því að til þess að geta notað H-Bridge mega tveir pinnar aldrei vera báðir HIGH eða lOW því þá short circuitar það því þá er rafmagnið ekki að flæða rétt.  
+* L293D er með tvo +V pinna (8 and 16), útskýrðu þá.  
+Pinni 8 er notaður til að gefa straum til motorana sem eru tengdir og pinni 16 er notaður til þess að gefa straums til L293D chippinu sjálfu.
+* Brushed DC motor  
+Brushed DC motorar eru ódýrir mótorar sem að koma í mjög mörgum stærðum sem notar kopar hring til að snúa sér. Það er hægt að nota hann í t.d. leikföng því að hann er mjög ódýr og kemur í mörgum stærðum, það er líka hægt að nota hann í símum sem buzzer með þvi að nota mjög lítinn motor sem að er svakalega ódýrt.  
+* Brushless DC motor  
+Brushless DC motorar gefa miklu minna hljóð frá sér heldur en brushed DC motorar og eru miklu einfaldari en þeir. Því að þeir eru svo hljóðlátir er meðal annars hægt að nota þá í viftur, dróna og rafmagnsbíla.  
+* Stepper motor  
+Stepper motorar færast í litlum skrefum og eru þá með mjög góða staðsetninganákvæmni og hraðanákvæmni. Út af nákvæmni þeirra eru þeir oft notaðir í 3D printurum, róbotum og prenturum.
