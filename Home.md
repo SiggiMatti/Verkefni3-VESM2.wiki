@@ -38,3 +38,6 @@ Transistorinn stjórnar kraftinum til mótorsins, diode gerir kraftinn frá tran
 * [Kóðaskrá](https://github.com/SiggiMatti/Verkefni3-VESM2/blob/master/dcmotor_mar23a/dcmotor_mar23a.ino)  
 
 ## Verkefni 3.3
+* [Tinkercad hönnun]()
+* [Verkleg hönnun](https://github.com/SiggiMatti/Verkefni3-VESM2/blob/master/IMG_0256.MOV)
+* [Kóðaskrá]()
