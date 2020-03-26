@@ -41,3 +41,11 @@ Transistorinn stjórnar kraftinum til mótorsins, diode gerir kraftinn frá tran
 * [Tinkercad hönnun](https://www.tinkercad.com/things/7ODbnUXFFjz-verkefni-33)
 * [Verkleg hönnun](https://github.com/SiggiMatti/Verkefni3-VESM2/blob/master/IMG_0256.MOV)
 * [Kóðaskrá](https://github.com/SiggiMatti/Verkefni3-VESM2/blob/master/l39a-dcmotor_mar26a.ino)
+
+* Hvað er hægt að gera með L293D?  
+L293D eykur struminn sem að er gefinn til hans sem að leyfir okkur meðal annars að nota DC motor án þess að eyðileggja neitt því að hann þarf háan straum til að geta virkað.  
+* Hver er munurinn á L293 or L293D?  
+L293D hefur H-brú og það gerir því kleift að skipta um átt mótorsins með því að nota fjóra takka og það fer eftir því hverjir tveir takkar eru opnir hvor áttina straumurinn fer í.  
+* Í lesson 15 er eftirfarandi kóðabútur, útskýrðu hann útfrá H-Bridge  
+Þessi kóðabútur tekur inn hraða mótorsins og stillir hraðann og tekur líka inn hvort það er búið að ýta á takkann eða ekki og snýr honum við eða ekki út frá því. Þetta virkar með því að nota digitalWrite(in1Pin, ! reverse) og digitalWrite(in2Pin, reverse) því að með því að nota upphrópunarmerki hjá in1Pin þá þýðir það not og er öfugt við það sem reverse er svo ef reverse er HIGH þá væri in1Pin LOW, en in2Pin notar ekki upphrópunarmerki svo að þessir tveir pinnar eru aldrei það sama og það þarf líka að vera þannig því að til þess að geta notað H-Bridge mega tveir pinnar aldrei vera báðir HIGH eða lOW því þá short circuitar það því þá er rafmagnið ekki að flæða rétt.
+
